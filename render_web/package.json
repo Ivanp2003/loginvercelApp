@@ -1,10 +1,14 @@
 {
-  "name": "login-pro-vercel",
+  "name": "login-pro-render",
   "version": "1.0.0",
-  "description": "Vercel pages for email verification and password reset",
+  "description": "Servidor web para verificación y reset de contraseña",
+  "main": "server.js",
   "scripts": {
-    "deploy": "vercel --prod"
+    "start": "node server.js"
   },
-  "dependencies": {},
-  "devDependencies": {}
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
 }
