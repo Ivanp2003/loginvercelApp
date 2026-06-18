@@ -8,8 +8,8 @@ class AppConstants {
   // Deep Link Configuration
   static const String appScheme = 'loginpro';
 
-  // Vercel URLs (loaded from .env)
-  static String get vercelBaseUrl => dotenv.env['VERCEL_BASE_URL'] ?? '';
+  // Render URLs (loaded from .env)
+  static String get renderBaseUrl => dotenv.env['RENDER_BASE_URL'] ?? '';
   static const String emailVerificationPath = '/verify-email';
   static const String resetPasswordPath = '/reset-password';
 
